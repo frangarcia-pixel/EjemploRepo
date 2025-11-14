@@ -1,2 +1,5 @@
 Nom: Rex
 Element: Aire
+
+Historia:
+Té 300 anys. Pot comunicar-se amb humans.
